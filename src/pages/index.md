@@ -8,7 +8,7 @@ layout: ../layouts/Resume.astro
 
 **Full Stack Software Engineer**
 
-Prishtina, Kosovo | On-site
+Prishtina, Kosovo
 
 ---
 
