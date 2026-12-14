@@ -1,5 +1,5 @@
 ---
-title: Sherif Hoti — Full Stack Software Engineer · Prishtina, Kosovo
+title: Sherif Hoti | Full Stack Software Engineer | Prishtina, Kosovo
 description: Sherif Hoti is a full stack software engineer in Prishtina, Kosovo who builds web products end to end, most recently at Fella Health (YC-backed, operating as AIOS).
 layout: ../layouts/Resume.astro
 pdfLink: Sherif-Hoti-Resume.pdf
@@ -32,11 +32,11 @@ Prishtina, Kosovo | Hybrid
 - Started the move from Bull to BullMQ by migrating the first production queue. Every new queue after that was built on BullMQ.
 - Built shared email components in Customer.io so all campaign emails look consistent.
 - Worked on [Jesse](https://www.boltpharmacy.co.uk/how-we-use-ai):
-  - Prompt fine-tuning and then eval testing
-  - Monitoring how Jesse is behaving
-  - Adding and maintaining different tools
+  - Tuning prompts, then running evals on them
+  - Monitoring how Jesse behaved
+  - Adding and maintaining its tools
   - Feeding Jesse the right context and improving its decision making<br><br>
-- [Here](https://sheriff-hoti.github.io/Letter-Of-Reference-Sherif_Hoti.pdf) you can find the letter of reference from the VP of Engineering at AIOS.
+- Read the [letter of reference](https://sheriff-hoti.github.io/Letter-Of-Reference-Sherif_Hoti.pdf) from the VP of Engineering at AIOS.
 
 ### [TelOS-Labs](https://www.linkedin.com/company/telos-labs-llc)
 
@@ -96,7 +96,7 @@ Prishtina, Kosovo | On-site
 
 | Albanian       | English          |
 | -------------- | -----------      |
-| Native speaker | High Proficiency |
+| Native speaker | High proficiency |
 
 ---
 
