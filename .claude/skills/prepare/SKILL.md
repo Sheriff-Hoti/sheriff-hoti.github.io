@@ -33,11 +33,11 @@ Done when you have the role, company and requirements list.
 
 ### 2. Fit check against the CVs
 
-For keyword scoring and ATS parsing detail, use `resume-ats-optimizer` and `tech-resume-optimizer`. Their bullet formulas and action-verb lists give way to the voice pass and what the CVs show.
+For the keyword match score, the Skills section and the ATS checks on the built PDF, read [`ATS.md`](ATS.md).
 
-The CVs are the record of what the user has done. Build a table of every required and nice-to-have keyword: **have** (it appears in the main CV or a tailored copy in `cv/rover/*/`, note where), **never used** (per memory), or **unknown**. Ask about all unknowns in one numbered list. Done when every unknown has an answer.
+The main CV is the record of what the user has done. Build a table of every required and nice-to-have keyword: **have** (it appears in the main CV, note where), **never used** (per memory), or **unknown**. A keyword or phrase that only a tailored copy in `cv/rover/*/` shows is unknown too, and its question names that copy. Ask about all unknowns in one numbered list. Done when every unknown has an answer.
 
-A resume claims only what a CV already shows or the user just confirmed. For a never-used requirement, leave it out and let the summary carry the fit.
+A resume claims only what the main CV already shows or the user just confirmed. For a never-used requirement, leave it out and let the summary carry the fit.
 
 ### 3. Tailor
 
@@ -75,7 +75,7 @@ LaTeX setup:
 Done when the build succeeds, `pdffonts` lists the same IBM Plex fonts as the main CV, the page count is at most the main CV's, Type 3 count is 0, and the keywords extract as text. Give the user the PDF path to review. Rebuild after every edit.
 ## Application text
 
-Cover letters, recruiter emails, form answers and "about you" fields follow the voice pass and claim only what the CVs show. Keep them short. When a form asks for a list of skills, give one comma-separated line built from the post's keywords that the CVs show. A cover letter that needs a PDF goes next to the resume as `Sherif-Hoti-Cover-Letter.tex`.
+Cover letters, recruiter emails, form answers and "about you" fields follow the voice pass and claim only what the main CV shows or the user confirmed. Keep them short. When a form asks for a list of skills, give one comma-separated line built from the post's keywords that the main CV shows or the user confirmed. A cover letter that needs a PDF goes next to the resume as `Sherif-Hoti-Cover-Letter.tex`, with the main CV's preamble (Tectonic, IBM Plex fonts) and the step 5 checks. A "why this company" answer needs the user's own reason, so ask for it instead of reusing an older letter.
 
 ## Main CV and website
 
