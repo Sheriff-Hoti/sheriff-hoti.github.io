@@ -1,6 +1,6 @@
 export const SITE_TITLE = 'Sherif Hoti';
 export const SITE_DESCRIPTION =
-  'Sherif Hoti is a full stack software engineer in Prishtina, Kosovo who builds web products end to end, most recently at Fella Health (YC-backed, operating as AIOS).';
+  'Full stack software engineer in Prishtina, Kosovo who builds web products end to end, most recently at Fella Health (YC-backed, operating as AIOS).';
 export const SITE_URL = 'https://sheriff-hoti.github.io';
 
 export const LINKS = [
@@ -10,6 +10,9 @@ export const LINKS = [
 
 export const RESUME_PDF = '/Sherif-Hoti-Resume.pdf';
 
+// Link preview image (1200x630): the background-free photo plus name, made with ImageMagick.
+export const OG_IMAGE = '/og.jpg';
+
 // Structured data (JSON-LD) describing the person this site is about.
 // Google requires it to match what's visible on the page, so keep it in sync
 // with src/pages/index.md.
@@ -17,6 +20,7 @@ export const PERSON = {
   '@type': 'Person',
   name: SITE_TITLE,
   url: `${SITE_URL}/`,
+  image: `${SITE_URL}/portrait.webp`,
   jobTitle: 'Full Stack Software Engineer',
   description: SITE_DESCRIPTION,
   address: {

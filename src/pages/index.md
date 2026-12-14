@@ -1,6 +1,6 @@
 ---
 title: Sherif Hoti | Full Stack Software Engineer | Prishtina, Kosovo
-description: Sherif Hoti is a full stack software engineer in Prishtina, Kosovo who builds web products end to end, most recently at Fella Health (YC-backed, operating as AIOS).
+description: Full stack software engineer in Prishtina, Kosovo who builds web products end to end, most recently at Fella Health (YC-backed, operating as AIOS).
 layout: ../layouts/Resume.astro
 pdfLink: Sherif-Hoti-Resume.pdf
 ---
@@ -13,7 +13,7 @@ Prishtina, Kosovo | On-site
 
 ---
 
-I'm a full stack engineer with 4+ years of experience, mostly TypeScript with React on the frontend and Node.js, Express.js or Spring Boot on the backend. Most recently I was at Fella Health (YC-backed, operating as AIOS) while it grew to 200,000+ patients and $400M+ ARR. I was on the growth team, where I built lifecycle campaigns and WhatsApp messaging, worked on Jesse (the company's AI agent) and started our move from Bull to BullMQ. Before that I spent over three years at Telos-Labs working on React/Next.js apps and backend services, plus a year of AWS infrastructure with Terraform.
+I'm a full stack engineer with 4+ years of experience, mostly TypeScript with React on the frontend and Node.js, Express.js or Spring Boot on the backend. Most recently I was at Fella Health (YC-backed, operating as AIOS) while it grew to 200,000+ patients and $400M+ ARR. I was on the growth team, where I built lifecycle campaigns and WhatsApp messaging, worked on Jesse (the company's AI agent) and started our move from Bull to BullMQ. Before that I spent over three years at TelOS-Labs working on React/Next.js apps and backend services, plus a year of AWS infrastructure with Terraform.
 
 ---
 
@@ -63,7 +63,7 @@ Prishtina, Kosovo | On-site
 - Made React apps faster with lazy loading, smaller bundles and component refactors.
 - Connected Spring Boot and Express.js microservices running in Docker.
 - Wrote custom Keycloak authenticators and admin UI extensions.
-- Upgraded Spring Boot services from version 5 to 6, including dependency and security updates.<br><br>
+- Upgraded Spring Boot services from version 2 to 3 (Spring Framework 5 to 6), including dependency and security updates.<br><br>
 
 #### Junior Software Engineer | Oct 2022 - Dec 2023
 Prishtina, Kosovo | On-site

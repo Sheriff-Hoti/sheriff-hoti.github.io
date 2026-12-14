@@ -1,69 +1,35 @@
-# astro-resume
+# sheriff-hoti.github.io
 
-[![master](https://github.com/EmaSuriano/astro-resume/actions/workflows/master.yml/badge.svg)](https://github.com/EmaSuriano/astro-resume/actions/workflows/master.yml)
-![Dependabot status](https://badgen.net/github/dependabot/EmaSuriano/astro-resume)
-[![This project is using Percy.io for visual regression testing.](https://percy.io/static/images/percy-badge.svg)](https://percy.io/Ema-suriano/astro-resume)
+My personal site and resume, live at [sheriff-hoti.github.io](https://sheriff-hoti.github.io). Built with [Astro](https://astro.build).
 
-> Resume builder based on [Markdown](https://www.markdownguide.org/). Built with [Astro](https://astro.build/), and inspired by [Standard Resume](https://standardresume.co/).
->
-> Design adapted from [twoism](https://github.com/esafev/twoism) by Vlad Esafev (MIT, see `LICENSE-twoism`). Font: IBM Plex Mono (OFL, see `public/fonts/OFL.txt`).
+## Edit
 
-## [Demo](https://astro-resume.netlify.app)
+- Page text: `src/pages/index.md`
+- Name, description, links and structured data: `src/consts.ts`
+- Resume PDF: `public/Sherif-Hoti-Resume.pdf`, built separately from LaTeX
 
-## Features
+## Run locally
 
-- Light/dark mode follows the system setting
-- No need for complex data structure, just write your information in Markdown!
-- Resume PDF built separately from LaTeX and served from `public/Sherif-Hoti-Resume.pdf`
-- Deployed to GitHub Pages via GitHub Actions (any static hosting works).
-- Full Typescript support
+```sh
+npm install
+npm run dev      # http://localhost:4321
+npm run build    # type check and build to dist/
+```
 
-## UI
+## Portrait
 
-### Light mode
+The dithered portrait at the top of the page comes from a photo with the background removed:
 
-| Desktop                                                                                                                | Tablet                                                                                                                | Phone                                                                                                                |
-| ---------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
-| ![Desktop Light](https://user-images.githubusercontent.com/3399429/198139123-066a9575-b247-494c-bf89-d847cc079cba.png) | ![Tablet light](https://user-images.githubusercontent.com/3399429/198139120-df681ea7-9353-433f-863a-670f3f395995.png) | ![Phone light](https://user-images.githubusercontent.com/3399429/198139113-265d0597-e1cf-4733-ae53-c24bc2a218ac.png) |
+```sh
+rembg i -m u2net_human_seg photo.jpg cutout.png
+node scripts/create-portrait.mjs cutout.png                   # public/portrait-light.webp and portrait-dark.webp
+magick cutout.png -resize 288x288 public/portrait.webp        # real photo shown on hover
+```
 
-### Dark mode
+## Deploy
 
-| Desktop                                                                                                                | Tablet                                                                                                                | Phone                                                                                                                |
-| ---------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
-| ![Desktop Light](https://user-images.githubusercontent.com/3399429/198139151-a04eacbb-f627-4d29-ada6-d353bea60b81.png) | ![Tablet light](https://user-images.githubusercontent.com/3399429/198139141-82076204-7018-415b-b313-1bde36939a8a.png) | ![Phone light](https://user-images.githubusercontent.com/3399429/198139137-e29fa7c8-d152-46de-b038-85faae1e7652.png) |
+Every push to `main` deploys to GitHub Pages through `.github/workflows/deploy.yml`.
 
-## Project Structure
+## Credits
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
-
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
-
-Any static assets, like images, can be placed in the `public/` directory.
-
-## Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command             | Action                                             |
-| :------------------ | :------------------------------------------------- |
-| `yarn`              | Installs dependencies                              |
-| `yarn dev`          | Starts local dev server at `localhost:4321`        |
-| `yarn build`        | Build your production site to `./dist/`            |
-| `yarn preview`      | Preview your build locally, before deploying       |
-| `yarn astro ...`    | Run CLI commands like `astro add`, `astro preview` |
-| `yarn astro --help` | Get help using the Astro CLI                       |
-
-## How to setup your own resume?
-
-- You can quickly clone this repository by clicking on [Use this template](https://github.com/EmaSuriano/astro-resume/generate).
-- After your repository is created, you should modify [index.md](./src/pages/index.md) with your information.
-- Once you are done, push your changes into your repository.
-- Pushing to `main` deploys the site to GitHub Pages via `.github/workflows/deploy.yml`.
-
-## Contributing
-
-Feel free to open issues or/and pull requests into this repository to improve it!
-
-## License
-
-MIT.
+The design comes from [twoism](https://github.com/esafev/twoism) by Vlad Esafev (MIT, see `LICENSE-twoism`). The project started from [astro-resume](https://github.com/EmaSuriano/astro-resume) by Ema Suriano. Font: IBM Plex Mono (OFL, see `public/fonts/OFL.txt`).
