@@ -1,6 +1,6 @@
 export const SITE_TITLE = 'Sherif Hoti';
 export const SITE_DESCRIPTION =
-  'Full stack software engineer in Prishtina, Kosovo who builds web products end to end, most recently at Fella Health (YC-backed, operating as AIOS).';
+  'Full stack software engineer in Prishtina, Kosovo and Toptal member, most recently at AIOS, the YC-backed company behind Fella Health and Bolt Pharmacy.';
 export const SITE_URL = 'https://sheriff-hoti.github.io';
 
 export const LINKS = [
@@ -51,6 +51,9 @@ export const PERSON = {
     'Jest',
     'Cypress',
     'Agentic AI',
+    'Retrieval-augmented generation (RAG)',
+    'Claude Code',
+    'Codex',
     'C#',
     'Vue',
     'Solid',
