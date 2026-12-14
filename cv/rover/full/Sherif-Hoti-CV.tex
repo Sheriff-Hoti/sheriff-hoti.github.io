@@ -1,0 +1,152 @@
+%-------------------------
+% Sherif Hoti - CV (published as public/Sherif-Hoti-CV.pdf)
+% Based on Rover Resume - Base Template
+% Link: https://github.com/subidit/rover-resume
+% Build with tectonic (XeTeX engine, from the repo mise.toml). IBM Plex matches the website.
+%------------------------
+
+\documentclass[11pt]{article} % fontsize 10pt/11pt/12pt
+
+\usepackage[margin=1in, a4paper]{geometry}
+\usepackage{fontspec}
+% Fonts live in cv/rover/fonts so the CV builds the same on any machine
+\setmainfont{IBMPlexSans}[Path=../fonts/, Extension=.ttf, UprightFont=*-Regular, ItalicFont=*-Italic, BoldFont=*-SemiBold, BoldItalicFont=*-SemiBoldItalic]
+\newfontfamily\headingfont{IBMPlexMono}[Path=../fonts/, Extension=.ttf, UprightFont=*-Regular, BoldFont=*-SemiBold]
+\setcounter{secnumdepth}{0} % remove section numbering
+\usepackage{titlesec}
+\titlespacing{\subsection}{0pt}{*0}{*0} % remove vertical spacing above and below
+\titlespacing{\subsubsection}{0pt}{*0}{*0}
+\titleformat{\section}{\headingfont\large\bfseries\uppercase}{}{}{}[\titlerule]
+\titleformat*{\subsection}{\large\bfseries}
+\titleformat*{\subsubsection}{\normalsize\itshape}
+\usepackage{enumitem}
+\setlist[itemize]{noitemsep,left=0pt .. \parindent}
+\renewcommand{\labelitemi}{\textbullet}
+\renewcommand{\labelitemii}{$\circ$}
+\usepackage[hidelinks,bookmarks=false]{hyperref}
+\hypersetup{pdftitle={Sherif Hoti CV}, pdfauthor={Sherif Hoti}}
+\pagestyle{empty} % remove page number
+\emergencystretch=1em % loosen a line rather than overflow the margin
+\hyphenpenalty=10000 % never split words, so ATS parsers see whole keywords
+\frenchspacing % single space after periods
+
+
+\begin{document}
+
+\begin{center}
+	\begin{minipage}{0.4\textwidth}
+		{\headingfont\Huge\bfseries
+			SHERIF HOTI
+		} \\ \medskip
+		Full Stack Software Engineer
+	\end{minipage} \hfill
+	\begin{minipage}{0.55\textwidth}
+		\raggedleft
+		Prishtina, Kosovo \\
+		\href{mailto:sherifhoti1235@hotmail.com}{sherifhoti1235@hotmail.com} \\
+		\href{tel:+38349272656}{+383 49 272 656} \\
+		LinkedIn: \href{https://www.linkedin.com/in/sherif-hoti-92479b25a/}{linkedin.com/in/sherif-hoti-92479b25a} \\
+		GitHub: \href{https://github.com/Sheriff-Hoti}{github.com/Sheriff-Hoti}
+	\end{minipage}
+\end{center}
+
+\section{Summary}
+%=================%
+I'm a full stack engineer and a member of Toptal, a freelance network that typically accepts fewer than 3\% of applicants. I have 5 years of experience, mostly in TypeScript with React and Next.js on the frontend and Node.js, Express.js or Spring Boot on the backend. Before Toptal I spent eight months at AIOS, the YC-backed company behind Fella Health and Bolt Pharmacy. While I was there it grew to 200,000+ patients and {\char36}400M+ in annual revenue and stayed cash flow positive. I worked on Jesse, the company's AI agent, which handles more than 10,000 customer conversations a day and is responsible for over {\char36}100,000 in daily revenue. I also built lifecycle campaigns and WhatsApp messaging and started our move from Bull to BullMQ. Earlier I spent over three years at TelOS-Labs on React/Next.js apps and backend services, plus a year of AWS infrastructure with Terraform.
+
+\section{Work Experience}
+%=================%
+\subsection{\href{https://www.toptal.com/developers/resume/sherif-hoti}{Toptal} \hfill Remote}
+\subsubsection{Freelance Software Engineer \hfill Nov 2026 - Present}
+
+\medskip
+\subsection{\href{https://www.linkedin.com/company/aios-tech}{AIOS} \hfill Prishtina, Kosovo (Hybrid)}
+\subsubsection{Software Engineer, AI Lifecycle Growth team \hfill Feb 2026 - Sep 2026}
+\begin{itemize}
+	\item Built Customer.io campaigns aimed at leads and churned customers.
+	\item Created WhatsApp templates in Twilio with different content types (card, carousel, CTA, quick reply).
+	\item Added alerts for when a WhatsApp template gets rejected or paused.
+	\item Built features on the GraphQL API and tested them with Jest, running services locally in Docker.
+	\item Started the move from Bull to BullMQ by migrating the first production queue. Every new queue after that was built on BullMQ.
+	\item Built shared email components in Customer.io so all campaign emails look consistent.
+	\item Worked on \href{https://www.boltpharmacy.co.uk/how-we-use-ai}{Jesse}, the AI agent that handles 10,000+ customer conversations a day:
+	\begin{itemize}
+		\item Working on its TypeScript agent harness, including RAG, HyDE retrieval and dynamic LLM routing
+		\item Adding and maintaining the tools it uses to act on its own
+		\item Tuning prompts, then running evals on them
+		\item Monitoring how Jesse behaved
+		\item Feeding Jesse the right context and improving its decision making
+	\end{itemize}
+\end{itemize}
+Read the \href{https://sheriff-hoti.github.io/Letter-Of-Reference-Sherif_Hoti.pdf}{\underline{letter of reference}} from the VP of Engineering at AIOS.
+
+\medskip
+\subsection{\href{https://www.linkedin.com/company/telos-labs-llc}{TelOS-Labs} \hfill Prishtina, Kosovo}
+\subsubsection{Software Engineer \hfill Jan 2026 - Feb 2026}
+\begin{itemize}
+	\item Built Next.js App Router features using server and client components, ISR and caching.
+	\item Built a Tailwind design system on top of shadcn/ui components.
+	\item Set up openapi-fetch so calls to our backend services are fully typed.
+	\item Reviewed teammates' code and helped them with architecture decisions.
+\end{itemize}
+
+\subsubsection{Software Engineer \hfill Jan 2025 - Jan 2026}
+\begin{itemize}
+	\item Set up CI/CD pipelines for Terraform plan and apply.
+	\item Wrote reusable Terraform modules and standards for shared AWS environments.
+	\item Set up delegated admin for Security Hub, GuardDuty, Config and other AWS security services across the organization's accounts.
+	\item Added guardrails to those security services to cut noise and cost.
+	\item Rolled out infrastructure changes with other teams using previews and staged deploys.
+\end{itemize}
+
+\subsubsection{Software Engineer \hfill Jan 2024 - Jan 2025}
+\begin{itemize}
+	\item Made React apps faster with lazy loading, smaller bundles and component refactors.
+	\item Connected Spring Boot and Express.js microservices running in Docker.
+	\item Wrote custom Keycloak authenticators and admin UI extensions.
+	\item Upgraded Spring Boot services from version 2 to 3 (Spring Framework 5 to 6), including dependency and security updates.
+\end{itemize}
+
+\subsubsection{Junior Software Engineer \hfill Oct 2022 - Dec 2023}
+\begin{itemize}
+	\item Built UI features and Redux state in React/TypeScript, tested with Jest and Cypress.
+	\item Handled async requests and showed backend errors clearly in the UI.
+	\item Added backend routes in Express.js.
+	\item Used browser APIs such as the camera and clipboard in React components.
+\end{itemize}
+
+\section{Skills}
+%=================%
+\begin{description}[itemsep=0pt]
+	\item[Programming Languages] TypeScript, JavaScript, Java, C\#, SQL
+	\item[Frontend] React, Next.js, Redux, Tailwind CSS, shadcn/ui, Vue, Solid
+	\item[Backend] Node.js, Express.js, Spring Boot, BullMQ, Keycloak, REST APIs, GraphQL
+	\item[Databases] PostgreSQL, SQLite, Redis
+	\item[Cloud \& IaC] Amazon Web Services (AWS), Security Hub, GuardDuty, Config, Terraform
+	\item[CI/CD \& DevOps] GitHub Actions, TeamCity, Docker
+	\item[Testing] Jest, Cypress
+	\item[AI] Agentic AI, Retrieval-augmented generation (RAG), HyDE, dynamic LLM routing, LLM prompt tuning and evals
+	\item[Messaging] Customer.io, Twilio (WhatsApp)
+	\item[AI Coding Tools] Claude Code, Codex
+\end{description}
+
+\section{Education}
+%=================%
+\subsection{UBT, Prishtina | {\normalfont\itshape BSc Computer Science} \hfill Sep 2020}
+\begin{itemize}
+	\item Coursework in algorithms, object-oriented programming, databases, web infrastructure, graph theory and applied math.
+\end{itemize}
+
+\subsection{Gjimnazi i Specializuar Matematikor | {\normalfont\itshape High School Degree} \hfill Sep 2017 - Jun 2020}
+\begin{itemize}
+	\item Math-intensive track (analysis, number theory, combinatorics, algebra, geometry), plus Java/C++ programming and database basics.
+\end{itemize}
+
+\section{Languages}
+%=================%
+\begin{description}[itemsep=0pt]
+	\item[Albanian] Native speaker
+	\item[English] High proficiency
+\end{description}
+
+\end{document}

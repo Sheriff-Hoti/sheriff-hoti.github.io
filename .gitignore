@@ -24,4 +24,10 @@ pnpm-debug.log*
 .idea/
 
 # local CV/resume sources (not part of the site)
-cv/
+# The main CV source (builds public/Sherif-Hoti-CV.pdf) and its fonts are tracked. Tailored copies stay local.
+cv/*
+!cv/rover/
+cv/rover/*
+!cv/rover/full/
+!cv/rover/fonts/
+cv/rover/full/*.pdf
