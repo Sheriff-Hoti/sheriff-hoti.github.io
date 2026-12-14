@@ -37,7 +37,7 @@ A resume claims only what a CV already shows or the user just confirmed. For a n
 
 ### 3. Tailor
 
-Copy the main CV to `cv/rover/<company-slug>/Sherif-Hoti-Resume.tex` and edit the copy. Use the post's exact keyword spelling, and write acronyms both ways once (Amazon Web Services (AWS)). Cut bullets the role does not care about. Target one page.
+Copy the main CV to `cv/rover/<company-slug>/Sherif-Hoti-CV.tex` and edit the copy. Use the post's exact keyword spelling, and write acronyms both ways once (Amazon Web Services (AWS)). Cut bullets the role does not care about. Target one page.
 
 Apply `CV-FEEDBACK.md`: bullets say what changed, and carry figures only when the user confirmed them.
 
@@ -55,17 +55,16 @@ Done when a reread of the whole changed text finds no humanizer pattern and no g
 
 ```sh
 cd cv/rover/<company-slug>
-pdflatex -interaction=nonstopmode -halt-on-error Sherif-Hoti-Resume.tex
-rm -f Sherif-Hoti-Resume.aux Sherif-Hoti-Resume.log   # zsh: name files, no globs
-pdfinfo Sherif-Hoti-Resume.pdf | grep Pages
-pdffonts Sherif-Hoti-Resume.pdf | grep -c 'Type 3'      # must print 0
-pdftotext Sherif-Hoti-Resume.pdf - | grep -ci '<top keyword>'
+"$(mise -C <repo root> which tectonic)" -X compile Sherif-Hoti-CV.tex
+pdfinfo Sherif-Hoti-CV.pdf | grep Pages
+pdffonts Sherif-Hoti-CV.pdf | grep -c 'Type 3'      # must print 0
+pdftotext Sherif-Hoti-CV.pdf - | grep -ci '<top keyword>'
 ```
 
-LaTeX traps in this setup (only texlive-latexextra and binextra installed):
+LaTeX setup:
 
-- `lmodern` is missing. Leave it out.
-- Bullets are `$\bullet$` and dollar signs are `{\char36}`. Anything from TS1/textcomp adds a Type 3 bitmap font, which ATS parsers read badly.
+- The main CV uses fontspec with IBM Plex Sans (body) and IBM Plex Mono (name and section titles) to match the website. The font files sit in `cv/rover/fonts/` and every CV loads them with `Path=../fonts/`, so a tailored copy in `cv/rover/<company-slug>/` finds them too. fontspec needs the XeTeX engine, so CVs build with Tectonic, pinned in the repo `mise.toml` (cv/ sits in the main checkout, so point mise at a checkout that has it). Tectonic downloads the LaTeX packages it needs on first use. Older tailored copies still build with pdflatex in Computer Modern.
+- Dollar signs are `{\char36}`.
 - Fix bad line breaks with `\hyphenation{...}` or `\mbox{...}`.
 
 Done when the build succeeds, pages and Type 3 count are as expected, and the keywords extract as text. Give the user the PDF path to review. Rebuild after every edit.
@@ -75,4 +74,4 @@ Cover letters, recruiter emails, form answers and "about you" fields follow the 
 
 ## Main CV and website
 
-When the change belongs on the main CV, edit `full/Sherif-Hoti-CV.tex`, build it, copy the PDF to `public/Sherif-Hoti-Resume.pdf`, and mirror the text in `src/pages/index.md` and `src/consts.ts` (`SITE_DESCRIPTION`, `knowsAbout`). Email and phone appear in the resume PDF only, never in site HTML or markdown. Commit and push only when the user asks.
+When the change belongs on the main CV, edit `full/Sherif-Hoti-CV.tex`, build it, copy the PDF to `public/Sherif-Hoti-CV.pdf`, and mirror the text in `src/pages/index.md` and `src/consts.ts` (`SITE_DESCRIPTION`, `knowsAbout`). Email and phone appear in the CV PDF only, never in site HTML or markdown. Commit and push only when the user asks.
