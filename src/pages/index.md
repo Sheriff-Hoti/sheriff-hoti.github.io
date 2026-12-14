@@ -18,6 +18,11 @@ I'm a full stack engineer with 4+ years of experience, mostly TypeScript with Re
 
 ## Work Experience
 
+### [Toptal](https://www.toptal.com/developers/resume/sherif-hoti)
+
+#### Freelance Software Engineer | Nov 2026 - Present
+Remote
+
 ### [AIOS](https://www.linkedin.com/company/aios-tech)
 
 #### Software Engineer | Feb 2026 - Sep 2026
