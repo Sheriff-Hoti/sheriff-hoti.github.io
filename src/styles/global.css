@@ -80,6 +80,7 @@ body {
 
   font-size: 13px;
   max-width: 60em;
+  margin-inline: auto;
   padding: 7em;
 }
 
