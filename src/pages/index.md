@@ -2,7 +2,6 @@
 title: Sherif Hoti | Full Stack Software Engineer | Prishtina, Kosovo
 description: Full stack software engineer in Prishtina, Kosovo who builds web products end to end, most recently at Fella Health (YC-backed, operating as AIOS).
 layout: ../layouts/Resume.astro
-pdfLink: Sherif-Hoti-Resume.pdf
 ---
 
 # Sherif Hoti

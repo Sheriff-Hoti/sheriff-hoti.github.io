@@ -1,12 +1,12 @@
 ---
-import { LINKS, RESUME_PDF } from '@/consts';
+import { LINKS, CV_PDF } from '@/consts';
 ---
 
 <footer>
   <span>
     [↗]: {LINKS.map(({ label, href }) => (
       <><a target='_blank' rel='me noopener' href={href}>{label}</a>, </>
-    ))}<a target='_blank' href={RESUME_PDF}>Resume (PDF)</a>
+    ))}<a target='_blank' href={CV_PDF}>CV (PDF)</a>
   </span>
 </footer>
 

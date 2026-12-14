@@ -8,7 +8,7 @@ export const LINKS = [
   { label: 'LinkedIn', href: 'https://www.linkedin.com/in/sherif-hoti-92479b25a/' },
 ];
 
-export const RESUME_PDF = '/Sherif-Hoti-Resume.pdf';
+export const CV_PDF = '/Sherif-Hoti-CV.pdf';
 
 // Link preview image (1200x630): the background-free photo plus name, made with ImageMagick.
 export const OG_IMAGE = '/og.jpg';

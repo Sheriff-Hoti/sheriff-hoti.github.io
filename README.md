@@ -6,7 +6,7 @@ My personal site and resume, live at [sheriff-hoti.github.io](https://sheriff-ho
 
 - Page text: `src/pages/index.md`
 - Name, description, links and structured data: `src/consts.ts`
-- Resume PDF: `public/Sherif-Hoti-Resume.pdf`, built separately from LaTeX
+- CV PDF: `public/Sherif-Hoti-CV.pdf`, built separately from LaTeX with xelatex
 
 ## Run locally
 
