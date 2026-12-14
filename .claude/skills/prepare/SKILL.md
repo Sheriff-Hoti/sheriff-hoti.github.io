@@ -14,18 +14,22 @@ Private inputs live in the gitignored `cv/rover/`:
 
 ### 1. Read the post
 
-Get the full job text. Many boards render with JavaScript, so read them in Orca's browser, which runs the page and uses the user's signed-in profile (LinkedIn included):
+Open the link in Orca's browser (the `orca-cli` skill covers its commands). It runs the page's JavaScript and uses the user's signed-in profile. Pass `--page <id>` to every command so parallel sessions never read each other's tab:
 
 ```sh
 orca tab create --url '<job url>'      # prints the page id
-orca wait --timeout 8000
-orca eval --expression 'document.body.innerText'
-orca tab close --page <page id>
+orca wait --page <id> --timeout 8000
+orca eval --page <id> --expression 'document.body.innerText'
+orca tab close --page <id>
 ```
 
-Greenhouse also has a JSON API that lists the form questions: `https://boards-api.greenhouse.io/v1/boards/<board>/jobs/<id>?questions=true`.
+Only read pages. Applying, messaging and filling in forms stay with the user.
 
-Only read pages. Applying, messaging and filling in forms stay with the user. If nothing works, ask the user to paste the text. Done when you have the requirements list.
+`orca wait` often times out on pages that loaded fine. The text from `orca eval` decides whether the fetch worked.
+
+When the text is not the job post (an Orca error, a login wall, a captcha, an empty page, a closed or 404 listing), close the tab and stop. Tell the user what you saw and wait for them to fix it or paste the text.
+
+Done when you have the role, company and requirements list.
 
 ### 2. Fit check against the CVs
 
@@ -37,19 +41,19 @@ A resume claims only what a CV already shows or the user just confirmed. For a n
 
 ### 3. Tailor
 
-Copy the main CV to `cv/rover/<company-slug>/Sherif-Hoti-CV.tex` and edit the copy. Use the post's exact keyword spelling, and write acronyms both ways once (Amazon Web Services (AWS)). Cut bullets the role does not care about. Target one page.
+Copy the main CV to `cv/rover/<company-slug>/Sherif-Hoti-CV.tex` and edit the copy. Use the post's exact keyword spelling, and write acronyms both ways once (Amazon Web Services (AWS)). Cut bullets the role does not care about. The main CV sets the length and layout: stay within its page count, and keep its font size, margins and spacing. When cutting, bullets without figures go first, while confirmed figures, the reference letter link and Languages stay.
 
 Apply `CV-FEEDBACK.md`: bullets say what changed, and carry figures only when the user confirmed them.
 
 ### 4. Voice pass
 
-Run the `humanizer` skill over all changed resume and application text. On top of it, the user's own rules:
+Load the `humanizer` skill (Skill tool, not from memory of its rules) and run it over all changed resume and application text. On top of it, the user's own rules:
 
 - Plain verbs: built, wrote, set up, moved, made faster, fixed.
 - One idea per bullet, ending on the fact, with no purpose tail.
 - Punctuation guardrail: zero semicolons, zero em or en dashes, even where humanizer would allow one.
 
-Done when a reread of the whole changed text finds no humanizer pattern and no guardrail item.
+Done when humanizer was loaded and a reread of the whole changed text finds no humanizer pattern and no guardrail item.
 
 ### 5. Build and check
 
@@ -66,8 +70,9 @@ LaTeX setup:
 - The main CV uses fontspec with IBM Plex Sans (body) and IBM Plex Mono (name and section titles) to match the website. The font files sit in `cv/rover/fonts/` and every CV loads them with `Path=../fonts/`, so a tailored copy in `cv/rover/<company-slug>/` finds them too. fontspec needs the XeTeX engine, so CVs build with Tectonic, pinned in the repo `mise.toml` (cv/ sits in the main checkout, so point mise at a checkout that has it). Tectonic downloads the LaTeX packages it needs on first use. Older tailored copies still build with pdflatex in Computer Modern.
 - Dollar signs are `{\char36}`.
 - Fix bad line breaks with `\hyphenation{...}` or `\mbox{...}`.
+- The tailored copy keeps the main CV's preamble: engine, fonts, packages. When the build fails, stop and tell the user the error instead of changing the setup to make it pass.
 
-Done when the build succeeds, pages and Type 3 count are as expected, and the keywords extract as text. Give the user the PDF path to review. Rebuild after every edit.
+Done when the build succeeds, `pdffonts` lists the same IBM Plex fonts as the main CV, the page count is at most the main CV's, Type 3 count is 0, and the keywords extract as text. Give the user the PDF path to review. Rebuild after every edit.
 ## Application text
 
 Cover letters, recruiter emails, form answers and "about you" fields follow the voice pass and claim only what the CVs show. Keep them short. When a form asks for a list of skills, give one comma-separated line built from the post's keywords that the CVs show. A cover letter that needs a PDF goes next to the resume as `Sherif-Hoti-Cover-Letter.tex`.
