@@ -52,6 +52,8 @@ export const PERSON = {
     'Cypress',
     'Agentic AI',
     'Retrieval-augmented generation (RAG)',
+    'Claude Code',
+    'Codex',
     'C#',
     'Vue',
     'Solid',

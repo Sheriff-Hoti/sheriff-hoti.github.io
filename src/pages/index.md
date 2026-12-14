@@ -12,7 +12,7 @@ Prishtina, Kosovo | On-site
 
 ---
 
-I'm a full stack engineer and a member of Toptal, a freelance network that typically accepts fewer than 3% of applicants. I have 4+ years of experience, mostly in TypeScript with React and Next.js on the frontend and Node.js, Express.js or Spring Boot on the backend. Before Toptal I spent eight months at AIOS, the YC-backed company behind Fella Health and Bolt Pharmacy. While I was there it grew to 200,000+ patients and $400M+ in annual revenue and stayed cash flow positive. I worked on Jesse, the company's AI agent, which handles more than 10,000 customer conversations a day and is responsible for over $100,000 in daily revenue. I also built lifecycle campaigns and WhatsApp messaging and started our move from Bull to BullMQ. Earlier I spent over three years at TelOS-Labs on React/Next.js apps and backend services, plus a year of AWS infrastructure with Terraform.
+I'm a full stack engineer and a member of Toptal, a freelance network that typically accepts fewer than 3% of applicants. I have 5 years of experience, mostly in TypeScript with React and Next.js on the frontend and Node.js, Express.js or Spring Boot on the backend. Before Toptal I spent eight months at AIOS, the YC-backed company behind Fella Health and Bolt Pharmacy. While I was there it grew to 200,000+ patients and $400M+ in annual revenue and stayed cash flow positive. I worked on Jesse, the company's AI agent, which handles more than 10,000 customer conversations a day and is responsible for over $100,000 in daily revenue. I also built lifecycle campaigns and WhatsApp messaging and started our move from Bull to BullMQ. Earlier I spent over three years at TelOS-Labs on React/Next.js apps and backend services, plus a year of AWS infrastructure with Terraform.
 
 ---
 
@@ -25,10 +25,9 @@ Remote
 
 ### [AIOS](https://www.linkedin.com/company/aios-tech)
 
-#### Software Engineer | Feb 2026 - Sep 2026
+#### Software Engineer, AI Lifecycle Growth team | Feb 2026 - Sep 2026
 Prishtina, Kosovo | Hybrid
 
-- Worked on the AI Lifecycle Growth team.
 - Built Customer.io campaigns aimed at leads and churned customers.
 - Created WhatsApp templates in Twilio with different content types (card, carousel, CTA, quick reply).
 - Added alerts for when a WhatsApp template gets rejected or paused.
@@ -75,7 +74,7 @@ Prishtina, Kosovo | On-site
 
 - Built UI features and Redux state in React/TypeScript, tested with Jest and Cypress.
 - Handled async requests and showed backend errors clearly in the UI.
-- Added basic backend routes in Express.js.
+- Added backend routes in Express.js.
 - Used browser APIs such as the camera and clipboard in React components.
 
 ---
@@ -95,6 +94,7 @@ Prishtina, Kosovo | On-site
 - **Testing:** Jest, Cypress
 - **AI:** Agentic AI, Retrieval-augmented generation (RAG), HyDE, dynamic LLM routing, LLM prompt tuning and evals
 - **Messaging:** Customer.io, Twilio (WhatsApp)
+- **AI Coding Tools:** Claude Code, Codex
 
 ---
 
@@ -115,5 +115,5 @@ Math-intensive track (analysis, number theory, combinatorics, algebra, geometry)
 
 ### UBT
 
-#### BSc Computer Science | Sep 2020 - Present
+#### BSc Computer Science | Sep 2020
 Coursework in algorithms, object-oriented programming, databases, web infrastructure, graph theory and applied math.
